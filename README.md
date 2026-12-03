@@ -18,6 +18,10 @@ Detection: A dot appears above the torpedo once it comes within the torpedo dete
 3. Move them to `(wows)/bin/(latest_number)/res_mods/`. So the path will look like `res_mods/PnFModsLoader.py`, etc.
 4. Done!
 
+> [!IMPORTANT]
+> Updating from an older version? Delete `res_mods/gui/unbound2/PnFMods/AdvancedTorpedoMarker.unbound` and `res_mods/gui/unbound2/PnFMods/AdvancedTorpedoMarkerMinimapFix.unbound` first. The files moved to `gui/unbound2/@ttaro/advanced_torpedo_marker.unbound` and `gui/unbound2/@ttaro/advanced_torpedo_marker_minimap_fix.unbound`, and old ones left in place can break the mod.
+
+
 # Requirements
 You must install the following for this mod to work:
 - [TTaro Mod Utils](https://github.com/AndrewTaro/TTaroModUtils): the settings of this mod live there.
